@@ -1,6 +1,6 @@
 # Hi, I'm Eugene — Software Engineer & Architect
 
-**Headline:** Software Engineer | Ruby/Python/Java/Clojure, Generative AI, Algo Trading, Event Sourcing/CQRS/DDD, Computer Vision, Real-time Systems, Modern UI
+**Headline:** Software Engineer | Ruby/Python/Java/Clojure, Generative AI, Algo Trading, Event Sourcing/CQRS/DDD, Computer Vision, Real-time Systems, Modern UI.
 
 **Location:** Serbia, Belgrade  
 **Email:** [esshka@gmail.com](mailto:esshka@gmail.com)  
